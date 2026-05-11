@@ -1,0 +1,19 @@
+# Обязательные зависимости
+pandas>=1.5.0
+scikit-learn>=1.1.0
+openpyxl>=3.0.0
+numpy>=1.21.0
+
+# Веб-интерфейс
+streamlit>=1.28.0
+
+# Sentence-BERT (рекомендуется, но не обязательно — без него работает на TF-IDF)
+sentence-transformers>=2.2.0
+torch>=1.13.0
+
+# Парсеры (если нужно перезапускать сбор данных)
+requests>=2.28.0
+beautifulsoup4>=4.11.0
+selenium>=4.0.0
+webdriver-manager>=3.8.0
+lxml>=4.9.0
